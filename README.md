@@ -33,3 +33,6 @@ Hacemos la importación del archivo del inventario de Excel (Inventario_Hardware
 
 ## Resultado en la visualización
 Este resultado en la visualización de datos por las diferentes graficas nos muestra cada variable precisa para descubrir informaciones útiles y tener la mejor decisión con evidencia tomadas seleccionando cada gráficas y segmentación de datos del inventario de hardware como nos muestra en el Área de Marketing mostrando casa suma de equipos de hardware y marcas, el activo del equipo.
+
+![precios_responsables](Imagenes/Precios&responsables.png)
+

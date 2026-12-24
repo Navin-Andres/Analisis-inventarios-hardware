@@ -15,10 +15,21 @@ Se confirmó las informaciónes Principales a monitorear como:
 * Fechas (Compra, Fin de garantía, Baja)
 * Precio Unitario, Cantidad, Costo Total, Depreciación Anual
 
-## Implementación Transformación y Limpieza de Datos. 
-Hacemos la importación del archivo del inventario de Excel (Inventario_Hardware_COP.xls) en Power BI, seleccionamos la tabla y daremos en transformar datos. Power Query Transformamos y limpiamos datos como valores nulos y cambiar los valores de los precios unitarios a decimales fijo.
+## Implementación de Solución
+Hacemos la importación del archivo del inventario de Excel (Inventario_Hardware_COP.xls) en Power BI, Power Query para Limpieza de datos nulos y transformación de valores de Precios Unitario a decimal fijo.
 
 ## Visualizacion de Datos por Dashboard
-La suma de costo por área, en la gráfica circular se observa la suma de cantidad de sistemas operativo, se incluye en la barra agrupadas esta, la suma de cantidad por área de la empresa y los tipos que son como los equipos hardware.
 
-![dashboard_inventario](Imagenes/DasdboarddeInventarios.png) 
+![dashboard_inventario](Imagenes/dashboard_Inventarios.png)
+
+* En la primera pagina de visualización la suma de costo total de 169.627596 millones y graficas de barra suma de 40 cantidad de estado activo y 6 en reparación.
+* La suma de costo por área, en la gráfica circular se observa la suma de cantidad de sistemas operativo, se incluye en la barra agrupadas esta, la suma de cantidad por área de la empresa y los tipos que son como los equipos hardware.
+* Vemos la suma de cantidad por marca de los equipos activos, de ultimo se coloca una tarjeta de costo total y la segmentación de datos de tipos (Celular, computador, portátil) y la segmentación de Áreas (Dirección, finanzas, logística, marketing).
+
+![precios_responsables](Imagenes/Precios&responsables.png)
+
+* Este es otra graficas como la suma de precio unitario de los equipos comprado, la suma total del responsable en la barra circular y la suma cantidad en la barra apiladas. Tomando otra grafica lineal de suma de cantidad por (años, mes, y tipo) indicando así la estadística de los equipos comprados por ciertas fechas.
+* Agregamos una tabla en el reporte como responsable, tipo, estado que esto nos fija las filas de cada responsable de los equipos asignado o sin asignado con el estado de tipo y uso.
+
+## Resultado en la visualización
+Este resultado en la visualización de datos por las diferentes graficas nos muestra cada variable precisa para descubrir informaciones útiles y tener la mejor decisión con evidencia tomadas seleccionando cada gráficas y segmentación de datos del inventario de hardware como nos muestra en el Área de Marketing mostrando casa suma de equipos de hardware y marcas, el activo del equipo.

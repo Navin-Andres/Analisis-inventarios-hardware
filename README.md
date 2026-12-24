@@ -32,7 +32,9 @@ Hacemos la importación del archivo del inventario de Excel (Inventario_Hardware
 * Agregamos una tabla en el reporte como responsable, tipo, estado que esto nos fija las filas de cada responsable de los equipos asignado o sin asignado con el estado de tipo y uso.
 
 ## Resultado en la visualización
-Este resultado en la visualización de datos por las diferentes graficas nos muestra cada variable precisa para descubrir informaciones útiles y tener la mejor decisión con evidencia tomadas seleccionando cada gráficas y segmentación de datos del inventario de hardware como nos muestra en el Área de Marketing mostrando casa suma de equipos de hardware y marcas, el activo del equipo.
+Se hace los procesos de las gráficas por cada variable de cantidades de equipos, áreas de empresas, marca y modelos de hardware, y los precios totales y unitarios como resultado  por las diferentes graficas nos muestra cada variable precisa para descubrir informaciones útiles y tener la mejor decisión con evidencia tomadas de datos del inventario de hardware como nos muestra en el Área de Marketing mostrando casa suma de equipos de hardware y marcas, el activo del equipo.
 
-![precios_responsables](Imagenes/Precios&responsables.png)
+
+
+![precios_responsables](Imagenes/marketing.png)
 

@@ -15,7 +15,10 @@ Se confirmó las informaciónes Principales a monitorear como:
 * Fechas (Compra, Fin de garantía, Baja)
 * Precio Unitario, Cantidad, Costo Total, Depreciación Anual
 
-## Implementación de la solución
-Hacemos la importación del archivo del inventario de Excel !([Dataset/Inventario_Hardware_COP.xlsx]) en Power BI, seleccionamos la tabla y daremos en transformar datos. Power Query Transformamos y limpiamos datos como valores nulos y cambiar los valores de los precios unitarios a decimales fijo.
+## Implementación Transformación y Limpieza de Datos. 
+Hacemos la importación del archivo del inventario de Excel (Inventario_Hardware_COP.xls) en Power BI, seleccionamos la tabla y daremos en transformar datos. Power Query Transformamos y limpiamos datos como valores nulos y cambiar los valores de los precios unitarios a decimales fijo.
 
+## Visualizacion de Datos por Dashboard
+La suma de costo por área, en la gráfica circular se observa la suma de cantidad de sistemas operativo, se incluye en la barra agrupadas esta, la suma de cantidad por área de la empresa y los tipos que son como los equipos hardware.
 
+![dashboard_inventario](Imagenes/DasdboarddeInventarios.png) 
